@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://swoodie.com/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://swoodie.com/contact.html</loc><priority>0.6</priority></url>
+  <url><loc>https://swoodie.com/disclosure.html</loc><priority>0.6</priority></url>
+  <url><loc>https://swoodie.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://swoodie.com/men-cabin.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/men-commuter.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/men-studio.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/men-sunday.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/notes.html</loc><priority>0.6</priority></url>
+  <url><loc>https://swoodie.com/what-is-a-swoodie.html</loc><priority>0.6</priority></url>
+  <url><loc>https://swoodie.com/women-cabin.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/women-commuter.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/women-studio.html</loc><priority>0.8</priority></url>
+  <url><loc>https://swoodie.com/women-sunday.html</loc><priority>0.8</priority></url>
+</urlset>
